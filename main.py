@@ -1,5 +1,5 @@
 import requests
-from config import BOT_TOKEN, CHAT_ID, TARGET_PRICE
+from config_example import BOT_TOKEN, CHAT_ID, TARGET_PRICE
 
 
 def get_bitcoin_price():
